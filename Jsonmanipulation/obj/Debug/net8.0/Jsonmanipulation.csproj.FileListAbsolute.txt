@@ -1,0 +1,14 @@
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\bin\Debug\net8.0\Jsonmanipulation.exe
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\bin\Debug\net8.0\Jsonmanipulation.deps.json
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\bin\Debug\net8.0\Jsonmanipulation.runtimeconfig.json
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\bin\Debug\net8.0\Jsonmanipulation.dll
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\bin\Debug\net8.0\Jsonmanipulation.pdb
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.AssemblyInfoInputs.cache
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.AssemblyInfo.cs
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.csproj.CoreCompileInputs.cache
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.dll
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\refint\Jsonmanipulation.dll
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.pdb
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\Jsonmanipulation.genruntimeconfig.cache
+C:\Users\rian\Desktop\exercicios-basicos C#\Jsonmanipulation\Jsonmanipulation\obj\Debug\net8.0\ref\Jsonmanipulation.dll
